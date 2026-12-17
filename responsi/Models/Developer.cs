@@ -1,6 +1,7 @@
 namespace responsi.Models
 {
     // class induk untuk DevFulltime dan DevFreelance
+    // abstract, jadi tidak bisa langsung di-new
     public abstract class Developer
     {
         // enkapsulasi: field private, diakses lewat property
@@ -43,8 +44,9 @@ namespace responsi.Models
             }
         }
 
-        // dua ini isinya beda tiap status kontrak, jadi diisi di class anak
+        // abstraction: ini isinya beda tiap status kontrak, jadi diisi di class anak
         public abstract string StatusKontrak { get; }
-        public abstract int HitungGaji();
+        public abstract double HitungSkor();
+        public abstract decimal HitungGaji();
     }
 }

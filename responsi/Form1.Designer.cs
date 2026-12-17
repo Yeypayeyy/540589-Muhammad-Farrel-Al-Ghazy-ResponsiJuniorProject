@@ -62,7 +62,7 @@ namespace responsi
             lblJudul.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
             lblJudul.Location = new Point(20, 12);
             lblJudul.Name = "lblJudul";
-            lblJudul.Size = new Size(700, 40);
+            lblJudul.Size = new Size(840, 40);
             lblJudul.Text = "Developer Team Performance Tracker";
             lblJudul.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -70,7 +70,7 @@ namespace responsi
             // 
             lblSubJudul.Location = new Point(20, 52);
             lblSubJudul.Name = "lblSubJudul";
-            lblSubJudul.Size = new Size(700, 25);
+            lblSubJudul.Size = new Size(840, 25);
             lblSubJudul.Text = "Aplikasi Pencatatan Kinerja dan Gaji Developer";
             lblSubJudul.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -133,7 +133,7 @@ namespace responsi
             gbDeveloper.Controls.Add(cmbStatus);
             gbDeveloper.Location = new Point(20, 95);
             gbDeveloper.Name = "gbDeveloper";
-            gbDeveloper.Size = new Size(700, 140);
+            gbDeveloper.Size = new Size(840, 140);
             gbDeveloper.TabStop = false;
             gbDeveloper.Text = "DATA DEVELOPER";
             // 
@@ -147,7 +147,7 @@ namespace responsi
             gbKinerja.Controls.Add(nudBug);
             gbKinerja.Location = new Point(20, 245);
             gbKinerja.Name = "gbKinerja";
-            gbKinerja.Size = new Size(700, 100);
+            gbKinerja.Size = new Size(840, 100);
             gbKinerja.TabStop = false;
             gbKinerja.Text = "DATA KINERJA";
             // 
@@ -156,7 +156,7 @@ namespace responsi
             gbPerforma.Controls.Add(dgvData);
             gbPerforma.Location = new Point(20, 410);
             gbPerforma.Name = "gbPerforma";
-            gbPerforma.Size = new Size(700, 230);
+            gbPerforma.Size = new Size(840, 230);
             gbPerforma.TabStop = false;
             gbPerforma.Text = "DAFTAR PERFORMA TIM";
             // 
@@ -203,7 +203,7 @@ namespace responsi
             // 
             // btnInsert
             // 
-            btnInsert.Location = new Point(90, 358);
+            btnInsert.Location = new Point(160, 358);
             btnInsert.Name = "btnInsert";
             btnInsert.Size = new Size(130, 38);
             btnInsert.TabIndex = 5;
@@ -213,7 +213,7 @@ namespace responsi
             // 
             // btnUpdate
             // 
-            btnUpdate.Location = new Point(300, 358);
+            btnUpdate.Location = new Point(370, 358);
             btnUpdate.Name = "btnUpdate";
             btnUpdate.Size = new Size(130, 38);
             btnUpdate.TabIndex = 6;
@@ -223,7 +223,7 @@ namespace responsi
             // 
             // btnDelete
             // 
-            btnDelete.Location = new Point(510, 358);
+            btnDelete.Location = new Point(580, 358);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(130, 38);
             btnDelete.TabIndex = 7;
@@ -243,7 +243,7 @@ namespace responsi
             dgvData.ReadOnly = true;
             dgvData.RowHeadersVisible = false;
             dgvData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvData.Size = new Size(670, 187);
+            dgvData.Size = new Size(810, 187);
             dgvData.TabIndex = 8;
             dgvData.CellClick += dgvData_CellClick;
             // 
@@ -251,7 +251,7 @@ namespace responsi
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(742, 658);
+            ClientSize = new Size(882, 658);
             Controls.Add(gbPerforma);
             Controls.Add(btnDelete);
             Controls.Add(btnUpdate);

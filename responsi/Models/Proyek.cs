@@ -5,11 +5,13 @@ namespace responsi.Models
     {
         private int _idProyek;
         private string _namaProyek;
+        private int _budget;
 
-        public Proyek(int idProyek, string namaProyek)
+        public Proyek(int idProyek, string namaProyek, int budget)
         {
             _idProyek = idProyek;
             _namaProyek = namaProyek;
+            _budget = budget;
         }
 
         public int IdProyek
@@ -20,6 +22,11 @@ namespace responsi.Models
         public string NamaProyek
         {
             get { return _namaProyek; }
+        }
+
+        public int Budget
+        {
+            get { return _budget; }
         }
     }
 }

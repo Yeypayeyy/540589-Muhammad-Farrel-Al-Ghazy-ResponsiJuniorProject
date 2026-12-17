@@ -30,6 +30,25 @@ insert into developer (id_proyek, nama_dev, status_kontrak, fitur_selesai, jumla
 (5, 'Dimas Saputra', 'Fulltime', 15, 4),
 (5, 'Laras Wulandari', 'Freelance', 7, 0);
 
+-- function untuk isi dropdown proyek
+
+create or replace function proyek_select()
+returns table (
+    id_proyek int,
+    nama_proyek text,
+    budget int
+)
+language plpgsql
+as
+$$
+begin
+    return query
+    select p.id_proyek, p.nama_proyek, p.budget
+    from proyek p
+    order by p.id_proyek;
+end
+$$;
+
 -- function untuk CRUD
 
 create or replace function dev_select()

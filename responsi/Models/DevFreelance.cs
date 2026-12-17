@@ -1,5 +1,6 @@
 namespace responsi.Models
 {
+    // freelance tidak punya gaji pokok, dibayar per fitur sesuai skornya
     public class DevFreelance : Developer
     {
         public override string StatusKontrak
@@ -7,15 +8,26 @@ namespace responsi.Models
             get { return "Freelance"; }
         }
 
-        // freelance tidak punya gaji pokok, dibayar per fitur
-        public override int HitungGaji()
+        // skor = 100 x (1 - (2 x bug) / (3 x fitur))
+        public override double HitungSkor()
         {
-            int gaji = (FiturSelesai * 30000) - (JumlahBug * 10000);
+            // belum ada fitur yang selesai, biar tidak dibagi 0
+            if (FiturSelesai == 0)
+                return 0;
 
-            // kalau bug-nya kebanyakan, gajinya mentok di 0
-            if (gaji < 0)
-                gaji = 0;
-            return gaji;
+            return 100 - (200.0 * JumlahBug) / (3 * FiturSelesai);
+        }
+
+        public override decimal HitungGaji()
+        {
+            double skor = HitungSkor();
+
+            if (skor >= 80)
+                return 500000 * FiturSelesai;
+            else if (skor >= 50)
+                return 400000 * FiturSelesai;
+            else
+                return 250000 * FiturSelesai;
         }
     }
 }
